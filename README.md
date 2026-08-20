@@ -1,0 +1,11 @@
+# dsh-new-year-menu · 年夜饭菜单
+
+## 工具
+
+- `new_year_menu`：年夜饭菜单：按参数返回家庭节庆筹备方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-new-year-menu
+```
